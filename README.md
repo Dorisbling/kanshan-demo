@@ -11,10 +11,3 @@
 - 切换到「秘书工作台」可创建待办、排日程和起草文稿。「问看山」提供可交互的离线问答示例。
 
 网页体验使用本地规则和示例数据。实时知乎查询、Windows 置顶桌宠、系统托盘等能力由桌面应用提供。
-
-## 部署到 GitHub Pages
-
-1. 解压 ZIP，在 GitHub 创建公开仓库，或选择已有的公开仓库。
-2. 在仓库的 `Code` 页面选择 `Add file` → `Upload files`，上传解压后的文件。让 `index.html` 位于仓库根目录，然后提交。
-3. 打开 `Settings` → `Pages`。在 `Source` 选择 `Deploy from a branch`，选刚提交的分支（通常是 `main`）和 `/(root)`，保存。
-4. 部署完成后，在 `Settings` → `Pages` 点击 `Visit site`。从浏览器地址栏复制页面地址，填入参赛表单的「作品链接」。
